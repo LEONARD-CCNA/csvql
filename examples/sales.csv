@@ -1,0 +1,11 @@
+date,shop,item,quantity,price,paid_by
+2026-12-01,Roysambu,Maize flour 2kg,3,210,mpesa
+2026-12-01,Roysambu,Sugar 1kg,2,190,cash
+2026-12-01,Kasarani,Cooking oil 1L,1,380,mpesa
+2026-12-02,Kasarani,Maize flour 2kg,5,205,mpesa
+2026-12-02,Roysambu,Milk 500ml,10,65,cash
+2026-12-03,Thika,Sugar 1kg,4,185,
+2026-12-03,Roysambu,Cooking oil 1L,2,380,mpesa
+2026-12-04,Kasarani,Milk 500ml,6,65,mpesa
+2026-12-04,Thika,Maize flour 2kg,2,215,cash
+2026-12-05,Roysambu,Sugar 1kg,1,190,mpesa

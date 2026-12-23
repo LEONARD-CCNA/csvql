@@ -1,0 +1,16 @@
+[package]
+name = "csvql"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Run SQL queries straight on CSV files"
+license = "MIT"
+repository = "https://github.com/LEONARD-CCNA/csvql"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+lto = true
